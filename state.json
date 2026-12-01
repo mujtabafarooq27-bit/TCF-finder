@@ -1,6 +1,6 @@
 {
   "Vancouver": {
-    "text_hash": "4d95b8480f92cdde1e098155c83dfc61211078940531627daae14a107974f75e",
+    "text_hash": "5aa56a5c970ca88a9f0ef9f61c10d467175df9ef705e19c9952878c1c27237a8",
     "sessions": {
       "TCF-Canada December 11 , 2026 | Written & OralFriday 11 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Oct 5 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
         "is_open": false,
@@ -266,13 +266,41 @@
         "is_open": false,
         "spots_left": null
       },
-      "TCF-Canada November 30 , 2026 | Written & OralMonday 30 Nov 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Nov 26 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
-        "is_open": false,
-        "spots_left": null
+      "TCF-Canada-April 07, 2027 | Written & OralWednesday 07 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+        "is_open": true,
+        "spots_left": 40
       },
-      "TCF-Canada Novembre 30, 2026 | Written & OralMonday 30 Nov 2026 - 9am▸4pm | Sep 1 2026 3:00pm -Sep 8 2026 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
-        "is_open": false,
-        "spots_left": null
+      "TCF-Canada-April 12, 2027 | Written & OralMonday 12 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+        "is_open": true,
+        "spots_left": 40
+      },
+      "TCF-Canada-April 14, 2027 | Written & OralWednesday 14 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+        "is_open": true,
+        "spots_left": 40
+      },
+      "TCF-Canada-April 16, 2027 | Written & OralFriday 16 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+        "is_open": true,
+        "spots_left": 40
+      },
+      "TCF-Canada-April 19, 2027 | Written & OralMonday 19 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+        "is_open": true,
+        "spots_left": 40
+      },
+      "TCF-Canada-April 2, 2027 | Written & OralFriday 02 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+        "is_open": true,
+        "spots_left": 40
+      },
+      "TCF-Canada-April 21, 2027 | Written & OralWednesday 21 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+        "is_open": true,
+        "spots_left": 40
+      },
+      "TCF-Canada-April 23, 2027 | Written & OralFriday 23 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+        "is_open": true,
+        "spots_left": 40
+      },
+      "TCF-Canada-April 26, 2027 | Written & OralMonday 26 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+        "is_open": true,
+        "spots_left": 40
       },
       "Sun": {
         "is_open": false,
@@ -285,16 +313,8 @@
     }
   },
   "Edmonton": {
-    "text_hash": "1535c58670920786f00a69a2513be862661c7d2efd627612ea7ab524a066b34b",
+    "text_hash": "aa18f0fc3debe9147d9f6f9bcaaf0d06c5514568aa33d13b6f021796f44c29b3",
     "sessions": {
-      "TCF  Canada - November 30 | WrittenMonday 30 Nov 2026 - 9:20am▸12:20pmOralTo be confirmed | Oct 26 2026 10:20am -Oct 26 2026 11:20am | Alliance Française of Edmonton - Kingsway": {
-        "is_open": false,
-        "spots_left": null
-      },
-      "TCF  Canada - November 30* | WrittenMonday 30 Nov 2026 - 1:30pm▸4:30pmOralTo be confirmed | Oct 26 2026 2:30pm -Oct 26 2026 3:30pm | Alliance Française of Edmonton - Kingsway": {
-        "is_open": false,
-        "spots_left": null
-      },
       "TCF  Canada - December 2 | WrittenWednesday 02 Dec 2026 - 9:20am▸12:20pmOralTo be confirmed | Nov 2 2026 10:30am -Nov 2 2026 12:30pm | Alliance Française of Edmonton - Kingsway": {
         "is_open": false,
         "spots_left": null
