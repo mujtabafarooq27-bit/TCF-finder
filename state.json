@@ -1,6 +1,6 @@
 {
   "Vancouver": {
-    "text_hash": "5aa56a5c970ca88a9f0ef9f61c10d467175df9ef705e19c9952878c1c27237a8",
+    "text_hash": "f113772dfad830df9a878c5d172c6db3605920ac1eea13e2a4201ca605c20618",
     "sessions": {
       "TCF-Canada December 11 , 2026 | Written & OralFriday 11 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Oct 5 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
         "is_open": false,
@@ -10,9 +10,9 @@
         "is_open": false,
         "spots_left": null
       },
-      "TCF-Canada December 14 , 2026 | Written & OralMonday 14 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Oct 5 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
-        "is_open": false,
-        "spots_left": null
+      "TCF-Canada December 14 , 2026 | Written & OralMonday 14 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Dec 4 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+        "is_open": true,
+        "spots_left": 0
       },
       "TCF-Canada December 14, 2026 | Written & OralMonday 14 Dec 2026 - 9am▸4pm | Sep 14 2026 3:00pm -Sep 21 2026 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": false,
@@ -62,9 +62,9 @@
         "is_open": false,
         "spots_left": null
       },
-      "TCF-Canada December 9, 2026 | Written & OralWednesday 09 Dec 2026 - 9am▸4pm | Sep 14 2026 3:00pm -Oct 15 2026 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
-        "is_open": false,
-        "spots_left": null
+      "TCF-Canada December 9, 2026 | Written & OralWednesday 09 Dec 2026 - 9am▸4pm | Sep 14 2026 3:00pm -Dec 3 2026 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+        "is_open": true,
+        "spots_left": 0
       },
       "TCF-Canada February 01, 2027 | Written & OralMonday 01 Feb 2027 - 8am▸4pm | Nov 2 2026 4:00pm -Nov 9 2026 5:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
         "is_open": false,
@@ -398,7 +398,7 @@
     }
   },
   "Calgary": {
-    "text_hash": "31827854a7cd77180543fb0697d432b73c7962d47cc0a1f7214663a74a5b3ffe",
+    "text_hash": "dafd42679bf35199dea86cd910355bb9f7dfc1bc620ab44d666bb8cd68683f37",
     "sublinks": {
       "https://www.afcalgary.ca/exams/tcf/tcf-registrations-open-1607/": {
         "sold_out": true
