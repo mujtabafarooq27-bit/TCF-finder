@@ -1,12 +1,12 @@
 {
   "Vancouver": {
-    "text_hash": "9b16c15ae152dcad9bda2892525c99c83a42c6b3fbac1274a32bb0833693f42b",
+    "text_hash": "e887fb2108f2045520e4c9691f99471668e0d138e4ae0c48626e53b467ce7819",
     "sessions": {
       "TCF-Canada December 11 , 2026 | Written & OralFriday 11 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Oct 5 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
         "is_open": false,
         "spots_left": null
       },
-      "TCF-Canada December 11, 2026 | Written & OralFriday 11 Dec 2026 - 9am▸4pm | Sep 14 2026 3:00pm -Nov 28 2026 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+      "TCF-Canada December 11, 2026 | Written & OralFriday 11 Dec 2026 - 9am▸4pm | Sep 14 2026 3:00pm -Dec 9 2026 5:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": false,
         "spots_left": null
       },
@@ -26,7 +26,7 @@
         "is_open": false,
         "spots_left": null
       },
-      "TCF-Canada December 18 , 2026 | Written & OralFriday 18 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Nov 28 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+      "TCF-Canada December 18 , 2026 | Written & OralFriday 18 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Dec 11 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
         "is_open": false,
         "spots_left": null
       },
@@ -36,7 +36,7 @@
       },
       "TCF-Canada December 9 , 2026 | Written & OralWednesday 09 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Oct 5 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
         "is_open": false,
-        "spots_left": null
+        "spots_left": 1
       },
       "TCF-Canada December 9, 2026 | Written & OralWednesday 09 Dec 2026 - 9am▸4pm | Sep 14 2026 3:00pm -Dec 3 2026 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": false,
@@ -194,7 +194,7 @@
         "is_open": false,
         "spots_left": null
       },
-      "TCF-Canada January 20, 2027 | Written & OralWednesday 20 Jan 2027 - 8am▸4pm | Nov 2 2026 4:00pm -Nov 9 2026 5:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+      "TCF-Canada January 20, 2027 | Written & OralWednesday 20 Jan 2027 - 8am▸4pm | Nov 2 2026 4:00pm -Dec 11 2026 5:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
         "is_open": false,
         "spots_left": null
       },
@@ -313,7 +313,7 @@
     }
   },
   "Edmonton": {
-    "text_hash": "a20903de79be7d3595f5c0ff9b290799ae9b7ff53191849db9c41012d7ef73e1",
+    "text_hash": "ed97f91b67284d460e0f8b65ce2d4e2eed108638a74a7d11c3c1c283979e6ed3",
     "sessions": {
       "TCF  Canada - December 9 | WrittenWednesday 09 Dec 2026 - 9:20am▸12:20pmOralTo be confirmed | Nov 6 2026 2:10pm -Nov 6 2026 3:30pm | Alliance Française of Edmonton - Kingsway": {
         "is_open": false,
@@ -392,6 +392,14 @@
         "spots_left": null
       },
       "TCF  Canada - January 8 * | WrittenFriday 08 Jan 2027 - 1:30pm▸4:30pmOralTo be confirmed | Dec 3 2026 11:30am -Dec 3 2026 1:30pm | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 11 | WrittenMonday 11 Jan 2027 - 9:30am▸12:30pmOralTo be confirmed | Dec 9 2026 2:30pm -Dec 9 2026 4:30pm | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 11* | WrittenMonday 11 Jan 2027 - 1:30pm▸4:30pmOralTo be confirmed | Dec 9 2026 2:30pm -Dec 9 2026 4:30pm | Alliance Française of Edmonton - Kingsway": {
         "is_open": false,
         "spots_left": null
       }
