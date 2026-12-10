@@ -1,6 +1,6 @@
 {
   "Vancouver": {
-    "text_hash": "e887fb2108f2045520e4c9691f99471668e0d138e4ae0c48626e53b467ce7819",
+    "text_hash": "67d0d3d1a99105b3a37c32cdc0235fd03fefc793742978a13ba176a7cdc718a6",
     "sessions": {
       "TCF-Canada December 11 , 2026 | Written & OralFriday 11 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Oct 5 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
         "is_open": false,
@@ -31,14 +31,6 @@
         "spots_left": null
       },
       "TCF-Canada December 18, 2026 | Written & OralFriday 18 Dec 2026 - 9am▸4pm | Sep 14 2026 3:00pm -Sep 21 2026 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
-        "is_open": false,
-        "spots_left": null
-      },
-      "TCF-Canada December 9 , 2026 | Written & OralWednesday 09 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Oct 5 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
-        "is_open": false,
-        "spots_left": 1
-      },
-      "TCF-Canada December 9, 2026 | Written & OralWednesday 09 Dec 2026 - 9am▸4pm | Sep 14 2026 3:00pm -Dec 3 2026 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": false,
         "spots_left": null
       },
@@ -242,25 +234,57 @@
         "is_open": false,
         "spots_left": null
       },
+      "TCF-Canada-April 02, 2027 | Written & OralFriday 02 Apr 2027 - 8am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+        "is_open": true,
+        "spots_left": 16
+      },
+      "TCF-Canada-April 05, 2027 | Written & OralMonday 05 Apr 2027 - 8am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+        "is_open": true,
+        "spots_left": 16
+      },
       "TCF-Canada-April 07, 2027 | Written & OralWednesday 07 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": true,
         "spots_left": 40
+      },
+      "TCF-Canada-April 07, 2027 | Written & OralWednesday 07 Apr 2027 - 8am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+        "is_open": true,
+        "spots_left": 16
+      },
+      "TCF-Canada-April 09, 2027 | Written & OralFriday 09 Apr 2027 - 8am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+        "is_open": true,
+        "spots_left": 14
       },
       "TCF-Canada-April 12, 2027 | Written & OralMonday 12 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": true,
         "spots_left": 40
       },
+      "TCF-Canada-April 12, 2027 | Written & OralMonday 12 Apr 2027 - 8am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+        "is_open": true,
+        "spots_left": 16
+      },
       "TCF-Canada-April 14, 2027 | Written & OralWednesday 14 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": true,
         "spots_left": 40
+      },
+      "TCF-Canada-April 14, 2027 | Written & OralWednesday 14 Apr 2027 - 8am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+        "is_open": true,
+        "spots_left": 16
       },
       "TCF-Canada-April 16, 2027 | Written & OralFriday 16 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": true,
         "spots_left": 40
       },
+      "TCF-Canada-April 16, 2027 | Written & OralFriday 16 Apr 2027 - 8am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+        "is_open": true,
+        "spots_left": 14
+      },
       "TCF-Canada-April 19, 2027 | Written & OralMonday 19 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": true,
         "spots_left": 40
+      },
+      "TCF-Canada-April 19, 2027 | Written & OralMonday 19 Apr 2027 - 8am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+        "is_open": true,
+        "spots_left": 16
       },
       "TCF-Canada-April 2, 2027 | Written & OralFriday 02 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": true,
@@ -270,35 +294,11 @@
         "is_open": true,
         "spots_left": 40
       },
+      "TCF-Canada-April 21, 2027 | Written & OralWednesday 21 Apr 2027 - 8am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+        "is_open": true,
+        "spots_left": 16
+      },
       "TCF-Canada-April 23, 2027 | Written & OralFriday 23 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
-        "is_open": true,
-        "spots_left": 40
-      },
-      "TCF-Canada-April 26, 2027 | Written & OralMonday 26 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
-        "is_open": true,
-        "spots_left": 40
-      },
-      "TCF-Canada-April 28, 2027 | Written & OralWednesday 28 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
-        "is_open": true,
-        "spots_left": 40
-      },
-      "TCF-Canada-April 30, 2027 | Written & OralFriday 30 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
-        "is_open": true,
-        "spots_left": 40
-      },
-      "TCF-Canada-April 5, 2027 | Written & OralMonday 05 Apr 2027 - 9am▸5pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
-        "is_open": true,
-        "spots_left": 40
-      },
-      "TCF-Canada-April 9, 2027 | Written & OralFriday 09 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
-        "is_open": true,
-        "spots_left": 28
-      },
-      "TCF-Canada-March 1, 2027 | Written & OralMonday 01 Mar 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
-        "is_open": true,
-        "spots_left": 40
-      },
-      "TCF-Canada-March 15, 2027 | Written & OralMonday 15 Mar 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": true,
         "spots_left": 40
       },
@@ -313,16 +313,8 @@
     }
   },
   "Edmonton": {
-    "text_hash": "ed97f91b67284d460e0f8b65ce2d4e2eed108638a74a7d11c3c1c283979e6ed3",
+    "text_hash": "36811c0549d278bc6e340d8ab9cc2fa79951c46a0ab61be58cc17ac9e8ce35f8",
     "sessions": {
-      "TCF  Canada - December 9 | WrittenWednesday 09 Dec 2026 - 9:20am▸12:20pmOralTo be confirmed | Nov 6 2026 2:10pm -Nov 6 2026 3:30pm | Alliance Française of Edmonton - Kingsway": {
-        "is_open": false,
-        "spots_left": null
-      },
-      "TCF  Canada - December 9 * | WrittenWednesday 09 Dec 2026 - 1:30pm▸4:30pmOralTo be confirmed | Nov 5 2026 12:15pm -Nov 5 2026 2:30pm | Alliance Française of Edmonton - Kingsway": {
-        "is_open": false,
-        "spots_left": null
-      },
       "TCF  Canada - December 11 | WrittenFriday 11 Dec 2026 - 9:20am▸12:20pmOralTo be confirmed | Nov 6 2026 10:30am -Nov 6 2026 12:30pm | Alliance Française of Edmonton - Kingsway": {
         "is_open": false,
         "spots_left": null
