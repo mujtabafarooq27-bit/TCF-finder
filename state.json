@@ -1,15 +1,7 @@
 {
   "Vancouver": {
-    "text_hash": "11f552f7cc4943c81535e202dd5739adeb0908e07646c05ce090b20d35691a54",
+    "text_hash": "a81b3e310779bc3a8aa7eb9fb62c1d9f0b31372287a932ac428581562a716cd3",
     "sessions": {
-      "TCF-Canada December 11 , 2026 | Written & OralFriday 11 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Oct 5 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
-        "is_open": false,
-        "spots_left": null
-      },
-      "TCF-Canada December 11, 2026 | Written & OralFriday 11 Dec 2026 - 9am▸4pm | Sep 14 2026 3:00pm -Dec 9 2026 5:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
-        "is_open": false,
-        "spots_left": null
-      },
       "TCF-Canada December 14 , 2026 | Written & OralMonday 14 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Dec 4 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
         "is_open": false,
         "spots_left": null
@@ -302,6 +294,14 @@
         "is_open": true,
         "spots_left": 40
       },
+      "TCF-Canada-April 23, 2027 | Written & OralFriday 23 Apr 2027 - 8am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
+        "is_open": true,
+        "spots_left": 14
+      },
+      "TCF-Canada-April 26, 2027 | Written & OralMonday 26 Apr 2027 - 9am▸4pm | Jan 4 2027 3:00pm -Jan 11 2027 4:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+        "is_open": true,
+        "spots_left": 40
+      },
       "Sun": {
         "is_open": false,
         "spots_left": null
@@ -313,16 +313,8 @@
     }
   },
   "Edmonton": {
-    "text_hash": "36811c0549d278bc6e340d8ab9cc2fa79951c46a0ab61be58cc17ac9e8ce35f8",
+    "text_hash": "82f2cee40ed16a5bdfed14dc0020778ef7cba12401596430615920814a420fb2",
     "sessions": {
-      "TCF  Canada - December 11 | WrittenFriday 11 Dec 2026 - 9:20am▸12:20pmOralTo be confirmed | Nov 6 2026 10:30am -Nov 6 2026 12:30pm | Alliance Française of Edmonton - Kingsway": {
-        "is_open": false,
-        "spots_left": null
-      },
-      "TCF  Canada - December 11 * | WrittenFriday 11 Dec 2026 - 1:30pm▸4:30pmOralTo be confirmed | Nov 6 2026 10:30am -Nov 6 2026 12:30pm | Alliance Française of Edmonton - Kingsway": {
-        "is_open": false,
-        "spots_left": null
-      },
       "TCF  Canada - December 14 | WrittenMonday 14 Dec 2026 - 9:20am▸12:20pmOralTo be confirmed | Nov 9 2026 11:00am -Nov 9 2026 12:00pm | Alliance Française of Edmonton - Kingsway": {
         "is_open": false,
         "spots_left": null
