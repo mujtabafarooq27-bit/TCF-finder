@@ -1,6 +1,6 @@
 {
   "Vancouver": {
-    "text_hash": "1afd9f7be6de1c72f9753278df7b96d6d11ba394c430e27955bb4bedccd8e36f",
+    "text_hash": "3c407aba2d4e738e3d55d6f4bdd53d0bbf68db7b20c80619b88e304ae7d6aba5",
     "sessions": {
       "TCF-Canada December 16 , 2026 | Written & OralWednesday 16 Dec 2026 - 8am▸4pm | Sep 28 2026 3:00pm -Oct 5 2026 4:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
         "is_open": false,
@@ -104,7 +104,7 @@
       },
       "TCF-Canada February 26, 2027 | Written & OralFriday 26 Feb 2027 - 8am▸4pm | Nov 2 2026 4:00pm -Nov 9 2026 5:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
         "is_open": false,
-        "spots_left": null
+        "spots_left": 1
       },
       "TCF-Canada February 26, 2027 | Written & OralFriday 26 Feb 2027 - 9am▸4pm | Nov 2 2026 4:00pm -Nov 9 2026 5:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": false,
