@@ -383,6 +383,10 @@
   },
   "Calgary": {
     "text_hash": "34264a3545b82e9ac855c96ada51a3cf93b0d3de00cfdbf35cf6ced71f0be1eb",
-    "sublinks": {}
+    "sublinks": {
+      "https://www.afcalgary.ca/exams/tcf/tcf-registrations-open-1612-turtle/": {
+        "sold_out": true
+      }
+    }
   }
 }
