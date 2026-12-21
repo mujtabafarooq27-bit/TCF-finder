@@ -313,7 +313,7 @@
     }
   },
   "Edmonton": {
-    "text_hash": "bb57629f5a026dbb353d7eb64cc37bb6da8251fc321371a774e2a2cbc04e293e",
+    "text_hash": "840e04a9164386ead8a764df4c052277744da65a51c1f0745a179d535e893ade",
     "sessions": {
       "TCF  Canada - December 21 | WrittenMonday 21 Dec 2026 - 9:20am▸12:20pmOralTo be confirmed | Nov 16 2026 10:59am -Nov 16 2026 12:00pm | Alliance Française of Edmonton - Kingsway": {
         "is_open": false,
@@ -376,6 +376,30 @@
         "spots_left": null
       },
       "TCF  Canada - January 15 * | WrittenFriday 15 Jan 2027 - 1:30pm▸4:30pmOralTo be confirmed | Dec 16 2026 11:40am -Dec 16 2026 2:30pm | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 18* | WrittenMonday 18 Jan 2027 - 1:30pm▸4:30pmOralTo be confirmed | Dec 21 2026 9:45am -Dec 21 2026 11:30am | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 18 | WrittenMonday 18 Jan 2027 - 9:30am▸12:30pmOralTo be confirmed | Dec 21 2026 9:45am -Dec 21 2026 11:30am | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 20 | WrittenWednesday 20 Jan 2027 - 9:30am▸12:30pmOralTo be confirmed | Dec 21 2026 9:45am -Dec 21 2026 11:30am | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 20* | WrittenWednesday 20 Jan 2027 - 1:30pm▸4:30pmOralTo be confirmed | Dec 21 2026 9:45am -Dec 21 2026 11:30am | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 22 | WrittenFriday 22 Jan 2027 - 9:30am▸12:30pmOralTo be confirmed | Dec 21 2026 9:45am -Dec 21 2026 11:30am | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 22* | WrittenFriday 22 Jan 2027 - 1:30pm▸4:30pmOralTo be confirmed | Dec 21 2026 9:45am -Dec 21 2026 11:30am | Alliance Française of Edmonton - Kingsway": {
         "is_open": false,
         "spots_left": null
       }
