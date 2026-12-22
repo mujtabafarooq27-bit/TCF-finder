@@ -313,7 +313,7 @@
     }
   },
   "Edmonton": {
-    "text_hash": "8b3eea4457053e55fd0d3f6b406a7e2e31c1f9e4a747745883115e544e670c25",
+    "text_hash": "c4839e73519c06f8e2c35214322cbfbcad029bbd5c67b294d044ef626aed7624",
     "sessions": {
       "TCF  Canada - December 23 | WrittenWednesday 23 Dec 2026 - 9:30am▸12:30pmOralTo be confirmed | Nov 16 2026 10:59am -Nov 16 2026 12:30pm | Alliance Française of Edmonton - Kingsway": {
         "is_open": false,
@@ -422,7 +422,7 @@
     }
   },
   "Calgary": {
-    "text_hash": "321749d0cf65a3bfa262a8e6e0feb52af60b5e4e77694dc609e8ad6f566a1e53",
+    "text_hash": "333af2679bde64c085940d20b5d131bd4b59199753dfc488ec2ae74595c8ea5e",
     "sublinks": {
       "https://www.afcalgary.ca/exams/tcf/tcf-registrations-open-1612-turtle/": {
         "sold_out": true
