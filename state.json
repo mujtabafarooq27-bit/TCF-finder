@@ -313,7 +313,7 @@
     }
   },
   "Edmonton": {
-    "text_hash": "92661ee0a33ef54deea93b9bde0f481ff8b6ec5803f1dd46886c39559bb8f070",
+    "text_hash": "8b3eea4457053e55fd0d3f6b406a7e2e31c1f9e4a747745883115e544e670c25",
     "sessions": {
       "TCF  Canada - December 23 | WrittenWednesday 23 Dec 2026 - 9:30am▸12:30pmOralTo be confirmed | Nov 16 2026 10:59am -Nov 16 2026 12:30pm | Alliance Française of Edmonton - Kingsway": {
         "is_open": false,
@@ -394,11 +394,35 @@
       "TCF  Canada - January 22* | WrittenFriday 22 Jan 2027 - 1:30pm▸4:30pmOralTo be confirmed | Dec 21 2026 9:45am -Dec 21 2026 11:30am | Alliance Française of Edmonton - Kingsway": {
         "is_open": false,
         "spots_left": null
+      },
+      "TCF  Canada - January 25 | WrittenMonday 25 Jan 2027 - 9:30am▸12:30pmOralTo be confirmed | Dec 22 2026 9:45am -Dec 22 2026 11:30am | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 25* | WrittenMonday 25 Jan 2027 - 1:30pm▸4:30pmOralTo be confirmed | Dec 22 2026 9:45am -Dec 22 2026 12:30pm | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 27 | WrittenWednesday 27 Jan 2027 - 9:30am▸12:30pmOralTo be confirmed | Dec 22 2026 9:45am -Dec 22 2026 11:00am | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 27* | WrittenWednesday 27 Jan 2027 - 1:30pm▸4:30pmOralTo be confirmed | Dec 22 2026 9:45am -Dec 22 2026 12:30pm | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 29 | WrittenFriday 29 Jan 2027 - 9:30am▸12:30pmOralTo be confirmed | Dec 22 2026 9:45am -Dec 22 2026 11:00am | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
+      },
+      "TCF  Canada - January 29* | WrittenFriday 29 Jan 2027 - 1:30pm▸4:30pmOralTo be confirmed | Dec 22 2026 9:45am -Dec 22 2026 11:00am | Alliance Française of Edmonton - Kingsway": {
+        "is_open": false,
+        "spots_left": null
       }
     }
   },
   "Calgary": {
-    "text_hash": "34264a3545b82e9ac855c96ada51a3cf93b0d3de00cfdbf35cf6ced71f0be1eb",
+    "text_hash": "321749d0cf65a3bfa262a8e6e0feb52af60b5e4e77694dc609e8ad6f566a1e53",
     "sublinks": {
       "https://www.afcalgary.ca/exams/tcf/tcf-registrations-open-1612-turtle/": {
         "sold_out": true
