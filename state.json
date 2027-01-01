@@ -1,6 +1,6 @@
 {
   "Vancouver": {
-    "text_hash": "cfe28162e7d0b700efc75dd064d2aadfbc2d1fa3a482fc2eb1c4a78520801dc3",
+    "text_hash": "b130b5d4f90a0cf640054e446d06e0f2d47a827fb3dd3d5f3f6dea1002db345a",
     "sessions": {
       "TCF-Canada February 01, 2027 | Written & OralMonday 01 Feb 2027 - 8am▸4pm | Nov 2 2026 4:00pm -Nov 9 2026 5:00pm | Alliance Francaise - 320 Columbia St., New Westminster": {
         "is_open": false,
@@ -118,7 +118,7 @@
         "is_open": false,
         "spots_left": null
       },
-      "TCF-Canada January 11, 2027 | Written & OralMonday 11 Jan 2027 - 9am▸4pm | Nov 2 2026 4:00pm -Nov 9 2026 5:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
+      "TCF-Canada January 11, 2027 | Written & OralMonday 11 Jan 2027 - 9am▸4pm | Nov 2 2026 4:00pm -Dec 31 2026 8:00pm | Alliance Francaise - 6161 Cambie St., Vancouver": {
         "is_open": false,
         "spots_left": null
       },
@@ -414,7 +414,7 @@
     }
   },
   "Calgary": {
-    "text_hash": "333af2679bde64c085940d20b5d131bd4b59199753dfc488ec2ae74595c8ea5e",
+    "text_hash": "69e52a561d259aa783e680e1c27af512a14ccb2f1a52030b73095b6901accb71",
     "sublinks": {
       "https://www.afcalgary.ca/exams/tcf/tcf-registrations-open-1612-turtle/": {
         "sold_out": true
